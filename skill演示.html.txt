@@ -1,0 +1,19 @@
+1、读取邮箱内容
+使用imap-email skill，测试成功
+配置流程：让opencalw安装imap-email skill→在QQ邮箱-设置中生成IMA授权码，发给opencalw
+C:\Users\likai33\Desktop\1280X1280.PNG
+
+扩展性：如果用户使用outlook、163、gamail邮箱怎么配置？
+解答：imap-email可以管理任何支持 IMAP 协议的邮箱，但是企业邮箱IMAP获取难度比较高
+2、邮件内容智能分析
+使用email-importance-content-analysis skill筛选重要邮件
+[图片]
+3、重要邮件生成待办事项
+安装https://clawhub.ai/mjrussell/todoist skills，在rodolist软件中获取apikey发给opencalw
+[图片]
+[图片]
+
+4、待办事项定时提醒
+邮件定时提醒：每早9点00分定时排查近昨日邮件，筛选优先级并使用BOT推送
+待办时间提醒：待办事项到期前1小时提醒，通过BOT推送
+[图片]
